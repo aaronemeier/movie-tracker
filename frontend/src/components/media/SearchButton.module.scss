@@ -1,0 +1,9 @@
+@import '../../app/variables.module';
+
+.search,
+.search:focus {
+  color: $light;
+  border: 2px solid $primary;
+  background: $primary;
+  -webkit-appearance: textarea;
+}

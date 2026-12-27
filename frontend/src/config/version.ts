@@ -1,0 +1,4 @@
+// IMPORTANT: THIS FILE IS AUTO GENERATED! DO NOT MANUALLY EDIT
+export const VERSION = {
+  tag: 'v0.0.1',
+};

@@ -1,0 +1,47 @@
+{% load i18n %}
+
+{% block subject %}
+  {% blocktrans %}{{ app_name }} - Account activation{% endblocktrans %}
+{% endblock %}
+
+{% block text_body %}
+{% blocktrans %}
+      You're receiving this email because you've signed up for a {{ app_name }} account.
+{% endblocktrans %}
+
+{% trans "Please go to the following page to activate account:" %}
+{{ url }}
+
+{% include '_snippets/email/footer.txt' %}
+{% endblock text_body %}
+
+{% block html_body %}
+  {% include '_snippets/email/header.html' %}
+  <p>
+    {% blocktrans %}
+      You're receiving this email because you've signed up for a {{ app_name }} account.
+    {% endblocktrans %}
+    <br>
+    <br>
+  </p>
+
+  <table border="0" cellpadding="0" cellspacing="0"
+         style="border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: auto;">
+    <tbody>
+    <tr>
+      <td
+        style="font-family: Helvetica, sans-serif; font-size: 14px; vertical-align: top; background-color: #3498db; border-radius: 4px; text-align: center;"
+        valign="top" bgcolor="#3498db" align="center">
+        <a href="{{ url|safe }}" target="_blank"
+           style="display: inline-block; color: #ffffff; background-color: #3498db; border: solid 2px #3498db;
+                border-radius: 4px; box-sizing: border-box; cursor: pointer; text-decoration: none; font-size: 14px;
+                font-weight: bold; margin: 0; padding: 12px 24px; text-transform: capitalize; border-color: #3498db;">
+          {% trans "Activate account" %}
+        </a>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+
+  {% include '_snippets/email/footer.html' %}
+{% endblock html_body %}

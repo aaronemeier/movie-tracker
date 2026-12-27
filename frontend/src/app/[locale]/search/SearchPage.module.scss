@@ -1,0 +1,21 @@
+@import '../../variables.module';
+
+.search {
+  color: $light;
+  border: 2px solid $primary;
+  background: $primary;
+  -webkit-appearance: textarea;
+}
+
+.mediaWidget {
+  font-weight: 400;
+}
+.mediaWidgetTitle {
+  min-width: 200px;
+}
+
+.mediaWidget {
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}

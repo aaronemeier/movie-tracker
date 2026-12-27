@@ -1,0 +1,15 @@
+{
+    "Title": "Silicon Valley",
+    "Season": "6",
+    "totalSeasons": "6",
+    "Episodes": [
+        {
+            "Title": "Artificial Lack of Intelligence",
+            "Released": "2019-10-27",
+            "Episode": "1",
+            "imdbRating": "8.2",
+            "imdbID": "tt8270792"
+        }
+    ],
+    "Response": "True"
+}

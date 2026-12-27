@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %}
+  Blocked
+{% endblock %}
+
+<main>
+    <p>
+        Authentication attempt has failed {{ failure_limit }} times.
+        Your IP has been blocked for {{ cooloff_timedelta }} hours.
+    </p>
+</main>

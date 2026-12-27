@@ -1,0 +1,236 @@
+{
+  "MaintenancePage": {
+    "title": "Ongoing maintenance",
+    "message": "We are currently performing updates. Please come back later."
+  },
+  "NotFoundPage": {
+    "title": "Page not found",
+    "message": "The page you are looking for does not exist.",
+    "backToHome": "Please check the URL or <link>go back</link>."
+  },
+  "LocaleSwitcher": {
+    "changeLocale": "Change language",
+    "locale": "{locale, select, de {🇩🇪 Deutsch} en {🇺🇸 English} other {Unknown}}"
+  },
+  "UpcomingSection": {
+    "loadMoreButton": "Load more"
+  },
+  "Loader": {
+    "loading": "Loading..."
+  },
+  "HomePage": {
+    "title": "New movies and TV shows"
+  },
+  "WelcomeSection": {
+    "welcome": "Track upcoming movies or TV shows by email or calendar notifications.",
+    "signUpButton": "Sign up",
+    "loginButton": "Login"
+  },
+  "MediaImage": {
+    "posterAlt": "Film poster of {title}"
+  },
+  "MediaDetailPage": {
+    "title": "{title} - Details",
+    "titleUnknown": "Unknown title",
+    "director": "Director",
+    "writer": "Writer",
+    "actors": "Actors",
+    "episode": "Episode",
+    "show": "Show",
+    "released": "Released",
+    "release": "Release",
+    "upcomingEpisode": "Upcoming episode",
+    "upcomingEpisodeUnknownReleaseDateText": "Release date tbd",
+    "showEndedText": "Completely released in {year}",
+    "showNotEndedText": "TBD",
+    "addToWatchlist": "Add to watchlist",
+    "removeFromWatchlist": "Remove from watchlist",
+    "adminDropdownButtonText": "Admin",
+    "loadMetadataButtonText": "Load metadata",
+    "login": "Login to track this title",
+    "itemNotFound": "Item not found"
+  },
+  "LoginPage": {
+    "title": "Login",
+    "invalidCredentials": "Invalid email or password",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "placeHolderEmail": "Email",
+    "placeHolderPassword": "Password",
+    "labelEmail": "Email",
+    "labelPassword": "Password",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Login",
+    "noAccount": "Don't have an account? <link>Sign up</link>"
+  },
+  "ResendActivationPage": {
+    "title": "Resend activation email",
+    "invalidEmail": "Invalid email address",
+    "tooManyRequests": "You have exceeded the maximum number of activation attempts. Please try again later.",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "introText": "Please enter your email address to resend the activation email",
+    "placeHolderEmail": "Email",
+    "labelEmail": "Email",
+    "resendActivationButton": "Resend activation email",
+    "activationEmailSent": "An email for activation has been sent to {email}. Please check your inbox.",
+    "signUpLink": "Need a new account? Back to <link>Sign up</link>"
+  },
+  "ResetPasswordRequestPage": {
+    "title": "Reset password",
+    "placeHolderEmail": "Email",
+    "labelEmail": "Email",
+    "tooManyRequests": "You have exceeded the maximum number of password reset attempts. Please try again later.",
+    "invalidEmail": "Invalid email address",
+    "introText": "Please enter your email address to reset your password.",
+    "sendPasswordResetButton": "Send password reset link",
+    "successMessage": "An email to reset your password has been sent to {email}. Please check your inbox.",
+    "unknownError": "Unknown error occurred. Please try again."
+  },
+  "ResetPasswordConfirmationPage": {
+    "title": "Confirm password reset",
+    "newPasswordMinLength": "New password must be at least {count} characters long",
+    "newPasswordMaxLength": "New password should not be longer than {count} characters long",
+    "newPasswordConfirmationRequired": "Please confirm your new password",
+    "placeholderNewPassword": "New password",
+    "labelNewPassword": "New password",
+    "placeholderNewPasswordConfirmation": "Confirm new password",
+    "labelNewPasswordConfirmation": "Confirm new password",
+    "saveNewPasswordButton": "Save new password",
+    "invalidTokenOrUid": "The token is invalid or has expired. Please request a new password reset.",
+    "invalidUid": "The user ID is invalid. Please request a new password reset.",
+    "newPasswordInvalid": "This password is too common. Please choose a more secure password. Try to use a mix of letters, numbers, and special characters.",
+    "newPasswordConfirmationMismatch": "New password and confirmation do not match",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "successMessage": "New password saved. You can now log in with your new password.",
+    "loginLink": "Login here"
+  },
+  "SignUpPage": {
+    "title": "Sign up",
+    "invalidEmail": "Invalid email address",
+    "passwordMinLength": "Password must be at least {count} characters long",
+    "passwordMaxLength": "Password should not be longer than {count} characters long",
+    "tooManyRequests": "You have exceeded the maximum number of sign up attempts. Please try again later.",
+    "emailAlreadyExists": "Account with this email already exists",
+    "passwordRequirementNotMet": "This password is too common. Please choose a more secure password. Try to use a mix of letters, numbers, and special characters.",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "placeHolderEmail": "Email",
+    "labelEmail": "Email",
+    "placeHolderPassword": "Password",
+    "labelPassword": "Password",
+    "resendActivationLink": "Didn't get an email?",
+    "signUpButton": "Sign up",
+    "successMessage": "An email for activation has been sent to {email}. Please check your inbox.",
+    "hasAccount": "Already have an account? <link>Login instead</link>"
+  },
+  "WatchlistPage": {
+    "title": "Watchlist",
+    "errorDeletingSubscriptionTitle": "Error deleting subscription",
+    "errorDeletingSubscriptionMessage": "There was an error, please try again",
+    "previousButton": "Previous",
+    "nextButton": "Next",
+    "pageInfo": "Page {page} of {totalPages}",
+    "searchQueryInvalidMaxLength": "Maximum search query length is {count} characters",
+    "searchPlaceholder": "Search your watch list"
+  },
+  "SearchPage": {
+    "title": "Search",
+    "labelSearchAllMedia": "All",
+    "labelSearchMovie": "Movies",
+    "labelSearchTV": "TV Shows",
+    "labelSearchIMDB": "IMDB ID",
+    "placeHolderSearch": "Search ...",
+    "noResultsFound": "Nothing found. Please try again with a different query.",
+    "searchResultsCount": "Page {page} of {totalPages}",
+    "searchQueryRequired": "Search query is required",
+    "invalidPageNumber": "Page number must be a number",
+    "invalidMediaType": "Media type is invalid",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "invalidIMDBId": "Invalid IMDB ID. Please check the entered ID and try again."
+  },
+  "ProfileSettingsPage": {
+    "title": "Profile settings",
+    "errorUpdatingProfile": "There were some errors while updating your user profile. Please try again later.",
+    "successUpdatingProfile": "Successfully updated user profile.",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "labelCalendarEnabled": "Enable calendar access via iCal",
+    "labelSendCalendarNotifications": "Get updates via email",
+    "labelSendDailyNotifications": "Get daily updates",
+    "buttonDeleteAccount": "I'd like to delete my user account",
+    "buttonSaveChanges": "Save changes",
+    "loadingError": "User details can't be loaded at the moment. Please try again.",
+    "successUpdateProfile": "Successfully updated your profile.",
+    "errorUpdateProfile": "There was an error while updating your profile. Please try again."
+  },
+  "DeleteUserAccountModal": {
+    "title": "User account deletion",
+    "confirmation": "Do you really want to delete your account? <strong>This action cannot be undone</strong>",
+    "success": "Your user account has been deleted. You'll be logged out automatically in {count} seconds.",
+    "error": "There was an error while deleting your user. Please try again.",
+    "cancel": "Cancel",
+    "confirm": "Confirm deletion of my user account"
+  },
+  "PlexSettingsPage": {
+    "title": "Plex settings",
+    "description": "Add the RSS link of your Plex watchlist to automatically subscribe to the movies and shows on it. Items removed from the watchlist will be unsubscribed as well.",
+    "labelPlexWatchlistRssUrl": "Plex watchlist RSS URL",
+    "invalidUrl": "Please enter a valid URL.",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "successUpdatePlex": "Successfully updated your Plex settings.",
+    "errorUpdatePlex": "There was an error while updating your Plex settings. Please try again.",
+    "buttonSyncNow": "Sync now",
+    "successSync": "Sync started. Your watchlist will be synced in the background.",
+    "errorSync": "There was an error while starting the import. Please try again.",
+    "buttonSaveChanges": "Save changes",
+    "loadingError": "User details can't be loaded at the moment. Please try again."
+  },
+  "PasswordSettingsPage": {
+    "title": "Password settings",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "currentPasswordRequired": "Current password is required",
+    "currentPasswordInvalid": "Current password is invalid",
+    "newPasswordMinLength": "Password must be at least {count} characters long",
+    "newPasswordMaxLength": "Password should not be longer than {count} characters",
+    "confirmNewPasswordRequired": "Password confirmation is required",
+    "passwordsMustMatch": "Passwords must match",
+    "passwordChangeError": "There were some errors while changing your password. Please try again later.",
+    "passwordChangeSuccess": "Successfully updated password. You'll be signed out automatically in {count} seconds. ",
+    "passwordRequirementNotMet": "This password is too common. Please choose a more secure password. Try to use a mix of letters, numbers, and special characters.",
+    "labelCurrentPassword": "Current password",
+    "labelNewPassword": "New password",
+    "labelConfirmNewPassword": "Confirm new password",
+    "buttonSaveChanges": "Save changes"
+  },
+  "EmailSettingsPage": {
+    "title": "Email settings",
+    "unknownError": "Unknown error occurred. Please try again.",
+    "emailChangeError": "There was an error while changing the email. Please try again later.",
+    "emailChangeSuccess": "Successfully changed your email address. A confirmation email has been sent to your new address. Please check your inbox and confirm the new email address.",
+    "currentPasswordRequired": "Current password is required",
+    "invalidPassword": "Password is invalid",
+    "invalidEmail": "Invalid email address",
+    "labelCurrentPassword": "Current password",
+    "labelNewEmail": "New email",
+    "buttonSaveChanges": "Save changes"
+  },
+  "EmailSettingsConfirmationPage": {
+    "title": "Email activation",
+    "invalidTokenOrUid": "The token is invalid or has expired. Please request a new activation email.",
+    "buttonRetry": "Retry",
+    "emailActivationError": "There was an error while activating the new email. Please try again.",
+    "emailActivationSuccess": "Successfully updated your new email address to {email}. You'll be signed out automatically in {count} seconds. "
+  },
+  "NavBar": {
+    "discover": "Discover",
+    "watchlist": "Watchlist",
+    "settings": "Settings" ,
+    "logout": "Logout"
+  },
+  "ActivateAccountPage": {
+    "title": "Account activation",
+    "success": "Successfully activated user account. You'll be redirected to the login page automatically in {count} seconds...",
+    "error": "There was an error while activating your user. Please try again.",
+    "tryAgain": "Try activation again"
+  },
+  "DiscoverPage": {
+      "title": "Discover"
+  }
+}

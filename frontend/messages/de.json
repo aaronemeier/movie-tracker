@@ -1,0 +1,239 @@
+{
+  "MaintenancePage": {
+    "title": "Laufende Wartungsarbeiten",
+    "message": "Wir führen gerade Aktualisierungen durch. Bitte schau später noch einmal vorbei."
+  },
+  "NotFoundPage": {
+    "title": "Seite nicht gefunden",
+    "message": "Die angeforderte Seite existiert nicht.",
+    "backToHome": "Bitte prüfe die URL oder <link>gehe zurück</link>."
+  },
+  "LocaleSwitcher": {
+    "changeLocale": "Sprache ändern",
+    "locale": "{locale, select, de {🇩🇪 Deutsch} en {🇺🇸 Englisch} other {Unbekannt}}"
+  },
+  "UpcomingSection": {
+    "loadMoreButton": "Mehr laden"
+  },
+  "Loader": {
+    "loading": "Wird geladen..."
+  },
+  "HomePage": {
+    "title": "Neue Filme und TV-Serien"
+  },
+  "WelcomeSection": {
+    "welcome": "Verfolge kommende Filme oder Serien per E-Mail oder Kalenderbenachrichtigungen.",
+    "signUpButton": "Registrieren",
+    "loginButton": "Anmelden"
+  },
+  "MediaImage": {
+    "posterAlt": "Filmplakat von {title}"
+  },
+  "MediaDetailPage": {
+    "title": "{title} - Details",
+    "titleUnknown": "Unbekannter Titel",
+    "director": "Regie",
+    "writer": "Drehbuch",
+    "actors": "Darsteller",
+    "episode": "Episode",
+    "show": "Serie",
+    "released": "Veröffentlicht",
+    "release": "Veröffentlichung",
+    "upcomingEpisode": "Bevorstehende Episode",
+    "upcomingEpisodeUnknownReleaseDateText": "Veröffentlichungsdatum wird noch bekanntgegeben",
+    "showEndedText": "Komplett veröffentlicht im Jahr {year}",
+    "showNotEndedText": "Noch offen",
+    "addToWatchlist": "Zur Watchlist hinzufügen",
+    "removeFromWatchlist": "Von der Watchlist entfernen",
+    "adminDropdownButtonText": "Admin",
+    "loadMetadataButtonText": "Metadaten laden",
+    "login": "Melde dich an, um diesen Titel zu verfolgen",
+    "itemNotFound": "Eintrag nicht gefunden"
+  },
+  "LoginPage": {
+    "title": "Anmelden",
+    "invalidCredentials": "Ungültige E-Mail oder Passwort",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "placeHolderEmail": "E-Mail",
+    "placeHolderPassword": "Passwort",
+    "labelEmail": "E-Mail",
+    "labelPassword": "Passwort",
+    "forgotPassword": "Passwort vergessen?",
+    "loginButton": "Anmelden",
+    "noAccount": "Noch kein Konto? <link>Jetzt registrieren</link>"
+  },
+  "ResendActivationPage": {
+    "title": "Aktivierungs-E-Mail erneut senden",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "tooManyRequests": "Du hast die maximale Anzahl an Aktivierungsversuchen überschritten. Bitte versuche es später erneut.",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "introText": "Bitte gib deine E-Mail-Adresse ein, um die Aktivierungs E-Mail erneut zu senden.",
+    "placeHolderEmail": "E-Mail",
+    "labelEmail": "E-Mail",
+    "resendActivationButton": "Aktivierungs E-Mail senden",
+    "activationEmailSent": "Eine E-Mail zur Aktivierung wurde an {email} gesendet. Bitte prüfe deinen Posteingang.",
+    "signUpLink": "Noch kein Konto? Zurück zur <link>Registrierung</link>"
+  },
+  "ResetPasswordRequestPage": {
+    "title": "Passwort zurücksetzen",
+    "placeHolderEmail": "E-Mail",
+    "labelEmail": "E-Mail",
+    "tooManyRequests": "Du hast die maximale Anzahl an Passwort-Zurücksetzungen überschritten. Bitte versuche es später erneut.",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "introText": "Bitte gib deine E-Mail-Adresse ein, um dein Passwort zurückzusetzen.",
+    "sendPasswordResetButton": "Link zum Zurücksetzen senden",
+    "successMessage": "Eine E-Mail zum Zurücksetzen deines Passworts wurde an {email} gesendet. Bitte prüfe deinen Posteingang.",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut."
+  },
+  "ResetPasswordConfirmationPage": {
+    "title": "Passwortzurücksetzung bestätigen",
+    "newPasswordMinLength": "Das neue Passwort muss mindestens {count} Zeichen lang sein",
+    "newPasswordMaxLength": "Das neue Passwort darf nicht länger als {count} Zeichen sein",
+    "newPasswordConfirmationRequired": "Bitte bestätige dein neues Passwort",
+    "placeholderNewPassword": "Neues Passwort",
+    "labelNewPassword": "Neues Passwort",
+    "placeholderNewPasswordConfirmation": "Neues Passwort bestätigen",
+    "labelNewPasswordConfirmation": "Neues Passwort bestätigen",
+    "saveNewPasswordButton": "Neues Passwort speichern",
+    "invalidTokenOrUid": "Der Token ist ungültig oder abgelaufen. Bitte fordere eine neue Passwortzurücksetzung an.",
+    "invalidUid": "Die Benutzer-ID ist ungültig. Bitte fordere eine neue Passwortzurücksetzung an.",
+    "newPasswordInvalid": "Dieses Passwort ist zu häufig. Bitte wähle ein sichereres Passwort. Nutze eine Mischung aus Buchstaben, Zahlen und Sonderzeichen.",
+    "newPasswordConfirmationMismatch": "Neues Passwort und Bestätigung stimmen nicht überein",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "successMessage": "Neues Passwort gespeichert. Du kannst dich nun mit deinem neuen Passwort anmelden.",
+    "loginLink": "Hier anmelden"
+  },
+  "SignUpPage": {
+    "title": "Registrieren",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "passwordMinLength": "Das Passwort muss mindestens {count} Zeichen lang sein",
+    "passwordMaxLength": "Das Passwort darf nicht länger als {count} Zeichen sein",
+    "tooManyRequests": "Du hast die maximale Anzahl an Registrierungsversuchen überschritten. Bitte versuche es später erneut.",
+    "emailAlreadyExists": "Für diese E-Mail existiert bereits ein Konto",
+    "passwordRequirementNotMet": "Dieses Passwort ist zu häufig. Bitte wähle ein sichereres Passwort. Nutze eine Mischung aus Buchstaben, Zahlen und Sonderzeichen.",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "placeHolderEmail": "E-Mail",
+    "labelEmail": "E-Mail",
+    "placeHolderPassword": "Passwort",
+    "labelPassword": "Passwort",
+    "resendActivationLink": "Keine E-Mail erhalten?",
+    "signUpButton": "Registrieren",
+    "successMessage": "Eine E-Mail zur Aktivierung wurde an {email} gesendet. Bitte prüfe deinen Posteingang.",
+    "hasAccount": "Du hast bereits ein Konto? <link>Stattdessen anmelden</link>"
+  },
+  "WatchlistPage": {
+    "title": "Watchlist",
+    "noNewRelease": "Noch keine neue Veröffentlichung",
+    "releasedOn": "Veröffentlicht am {date}",
+    "completelyReleasedOn": "Komplett veröffentlicht am {date}",
+    "errorDeletingSubscriptionTitle": "Fehler beim Löschen des Abos",
+    "errorDeletingSubscriptionMessage": "Es ist ein Fehler aufgetreten, bitte versuche es erneut",
+    "previousButton": "Zurück",
+    "nextButton": "Weiter",
+    "pageInfo": "Seite {page} von {totalPages}",
+    "searchQueryInvalidMaxLength": "Die maximale Länge der Suche beträgt {count} Zeichen",
+    "searchPlaceholder": "Durchsuche deine Watchlist"
+  },
+  "SearchPage": {
+    "title": "Suche",
+    "labelSearchAllMedia": "Alle",
+    "labelSearchMovie": "Filme",
+    "labelSearchTV": "Serien",
+    "labelSearchIMDB": "IMDb-ID",
+    "placeHolderSearch": "Suchen ...",
+    "noResultsFound": "Nichts gefunden. Bitte versuche es mit einer anderen Eingabe.",
+    "searchResultsCount": "Seite {page} von {totalPages}",
+    "searchQueryRequired": "Suchbegriff ist erforderlich",
+    "invalidPageNumber": "Die Seitenzahl muss eine Zahl sein",
+    "invalidMediaType": "Ungültiger Medientyp",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "invalidIMDBId": "Ungültige IMDb-ID. Bitte prüfe die eingegebene ID und versuche es erneut."
+  },
+  "ProfileSettingsPage": {
+    "title": "Profileinstellungen",
+    "errorUpdatingProfile": "Beim Aktualisieren deines Profils sind Fehler aufgetreten. Bitte versuche es später erneut.",
+    "successUpdatingProfile": "Profil erfolgreich aktualisiert.",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "labelCalendarEnabled": "Kalenderzugriff per iCal aktivieren",
+    "labelSendCalendarNotifications": "Updates per E-Mail erhalten",
+    "labelSendDailyNotifications": "Tägliche Updates erhalten",
+    "buttonDeleteAccount": "Ich möchte mein Benutzerkonto löschen",
+    "buttonSaveChanges": "Änderungen speichern",
+    "loadingError": "Benutzerdaten können derzeit nicht geladen werden. Bitte versuche es erneut.",
+    "successUpdateProfile": "Dein Profil wurde erfolgreich aktualisiert.",
+    "errorUpdateProfile": "Beim Aktualisieren deines Profils ist ein Fehler aufgetreten. Bitte versuche es erneut."
+  },
+  "DeleteUserAccountModal": {
+    "title": "Benutzerkonto löschen",
+    "confirmation": "Möchtest du dein Konto wirklich löschen? <strong>Diese Aktion kann nicht rückgängig gemacht werden</strong>",
+    "success": "Dein Benutzerkonto wurde gelöscht. Du wirst in {count} Sekunden automatisch abgemeldet.",
+    "error": "Beim Löschen deines Benutzers ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "cancel": "Abbrechen",
+    "confirm": "Löschen meines Benutzerkontos bestätigen"
+  },
+  "PlexSettingsPage": {
+    "title": "Plex-Einstellungen",
+    "description": "Füge den RSS-Link deiner Plex-Watchlist hinzu, um die Filme und Serien darauf automatisch zu abonnieren. Von der Watchlist entfernte Einträge werden ebenfalls deabonniert.",
+    "labelPlexWatchlistRssUrl": "Plex-Watchlist RSS-URL",
+    "invalidUrl": "Bitte gib eine gültige URL ein.",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "successUpdatePlex": "Deine Plex-Einstellungen wurden erfolgreich aktualisiert.",
+    "errorUpdatePlex": "Beim Aktualisieren deiner Plex-Einstellungen ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "buttonSyncNow": "Jetzt synchronisieren",
+    "successSync": "Sync gestartet. Deine Watchlist wird im Hintergrund synchronisiert.",
+    "errorSync": "Beim Starten des Imports ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "buttonSaveChanges": "Änderungen speichern",
+    "loadingError": "Benutzerdetails können derzeit nicht geladen werden. Bitte versuche es erneut."
+  },
+  "PasswordSettingsPage": {
+    "title": "Passworteinstellungen",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "currentPasswordRequired": "Aktuelles Passwort ist erforderlich",
+    "currentPasswordInvalid": "Aktuelles Passwort ist ungültig",
+    "newPasswordMinLength": "Das Passwort muss mindestens {count} Zeichen lang sein",
+    "newPasswordMaxLength": "Das Passwort darf nicht länger als {count} Zeichen sein",
+    "confirmNewPasswordRequired": "Passwortbestätigung ist erforderlich",
+    "passwordsMustMatch": "Passwörter müssen übereinstimmen",
+    "passwordChangeError": "Beim Ändern deines Passworts sind Fehler aufgetreten. Bitte versuche es später erneut.",
+    "passwordChangeSuccess": "Passwort erfolgreich aktualisiert. Du wirst in {count} Sekunden automatisch abgemeldet. ",
+    "passwordRequirementNotMet": "Dieses Passwort ist zu häufig. Bitte wähle ein sichereres Passwort. Nutze eine Mischung aus Buchstaben, Zahlen und Sonderzeichen.",
+    "labelCurrentPassword": "Aktuelles Passwort",
+    "labelNewPassword": "Neues Passwort",
+    "labelConfirmNewPassword": "Neues Passwort bestätigen",
+    "buttonSaveChanges": "Änderungen speichern"
+  },
+  "EmailSettingsPage": {
+    "title": "E-Mail-Einstellungen",
+    "unknownError": "Unbekannter Fehler. Bitte versuche es erneut.",
+    "emailChangeError": "Beim Ändern der E-Mail ist ein Fehler aufgetreten. Bitte versuche es später erneut.",
+    "emailChangeSuccess": "Deine E-Mail-Adresse wurde erfolgreich geändert. Eine Bestätigungs-E-Mail wurde an deine neue Adresse gesendet. Bitte prüfe deinen Posteingang und bestätige die neue E-Mail-Adresse.",
+    "currentPasswordRequired": "Aktuelles Passwort ist erforderlich",
+    "invalidPassword": "Passwort ist ungültig",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "labelCurrentPassword": "Aktuelles Passwort",
+    "labelNewEmail": "Neue E-Mail",
+    "buttonSaveChanges": "Änderungen speichern"
+  },
+  "EmailSettingsConfirmationPage": {
+    "title": "E-Mail-Aktivierung",
+    "invalidTokenOrUid": "Der Token ist ungültig oder abgelaufen. Bitte fordere eine neue Aktivierungs-E-Mail an.",
+    "buttonRetry": "Erneut versuchen",
+    "emailActivationError": "Beim Aktivieren der neuen E-Mail ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "emailActivationSuccess": "Deine neue E-Mail-Adresse wurde erfolgreich auf {email} geändert. Du wirst in {count} Sekunden automatisch abgemeldet. "
+  },
+  "NavBar": {
+    "discover": "Entdecken",
+    "watchlist": "Watchlist",
+    "settings": "Einstellungen",
+    "logout": "Abmelden"
+  },
+  "ActivateAccountPage": {
+    "title": "Kontoaktivierung",
+    "success": "Konto wurde erfolgreich aktiviert. Du wirst in {count} Sekunden automatisch zur Login Seite weitergeleitet.",
+    "error": "Es ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+    "tryAgain": "Aktivierung erneut versuchen"
+  },
+  "DiscoverPage": {
+    "title": "Entdecken"
+  }
+}

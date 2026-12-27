@@ -1,0 +1,57 @@
+{
+    "Title": "Silicon Valley",
+    "Season": "6",
+    "totalSeasons": "6",
+    "Episodes": [
+        {
+            "Title": "Artificial Lack of Intelligence",
+            "Released": "2019-10-27",
+            "Episode": "1",
+            "imdbRating": "8.2",
+            "imdbID": "tt8270792"
+        },
+        {
+            "Title": "Blood Money",
+            "Released": "2019-11-03",
+            "Episode": "2",
+            "imdbRating": "8.1",
+            "imdbID": "tt10422428"
+        },
+        {
+            "Title": "Hooli Smokes!",
+            "Released": "2019-11-10",
+            "Episode": "3",
+            "imdbRating": "8.4",
+            "imdbID": "tt10422430"
+        },
+        {
+            "Title": "Maximizing Alphaness",
+            "Released": "2019-11-17",
+            "Episode": "4",
+            "imdbRating": "7.4",
+            "imdbID": "tt10422432"
+        },
+        {
+            "Title": "Tethics",
+            "Released": "2019-11-24",
+            "Episode": "5",
+            "imdbRating": "7.7",
+            "imdbID": "tt10422434"
+        },
+        {
+            "Title": "RussFest",
+            "Released": "2019-12-01",
+            "Episode": "6",
+            "imdbRating": "8.5",
+            "imdbID": "tt10422436"
+        },
+        {
+            "Title": "Exit Event",
+            "Released": "2019-12-08",
+            "Episode": "7",
+            "imdbRating": "8.7",
+            "imdbID": "tt10422438"
+        }
+    ],
+    "Response": "True"
+}

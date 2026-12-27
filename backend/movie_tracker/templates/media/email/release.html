@@ -1,0 +1,70 @@
+{% load i18n %}
+
+{% block subject %}
+
+  {{ app_name }} - {% trans "New Releases" %}
+{% endblock subject %}
+
+{% block text_body %}
+{% trans "Good news! The following items on your list have recently been released:" %}
+{% for media_item in released_media_items %}
+- {{ media_item.title_formatted }} - {{ media_item.release_date }} ({{ media_item.detail_url }}){% endfor %}
+
+
+{% trans "Manage Watchlist:" %} {{ watchlist_url }}
+
+{% include '_snippets/email/footer.txt' %}
+
+{% endblock text_body %}
+
+{% block html_body %}
+  {% include '_snippets/email/header.html' %}
+
+  <p>{% trans "Good news! The following items on your list have recently been released:" %}
+    <br>
+    <br>
+  </p>
+
+  <ul>
+    {% for media_item in released_media_items %}
+      <li>
+        <a href="{{ media_item.detail_url }}" target="_blank">
+          {{ media_item.title_formatted }} - {{ media_item.release_date }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+  <br>
+  <br>
+  <table border="0" cellpadding="0" cellspacing="0" class="btn btn-primary"
+         style="border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; box-sizing: border-box; min-width: 100% !important;"
+         width="100%">
+    <tbody>
+    <tr>
+      <td align="center"
+          style="font-family: Helvetica, sans-serif; font-size: 14px; vertical-align: top; padding-bottom: 16px;"
+          valign="top">
+        <table border="0" cellpadding="0" cellspacing="0"
+               style="border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: auto;">
+          <tbody>
+          <tr>
+            <td
+              style="font-family: Helvetica, sans-serif; font-size: 14px; vertical-align: top; background-color: #3498db; border-radius: 4px; text-align: center;"
+              valign="top" bgcolor="#3498db" align="center"><a
+              href="{{ watchlist_url }}"
+              target="_blank"
+              style="display: inline-block; color: #ffffff; background-color: #3498db; border: solid 2px #3498db; border-radius: 4px; box-sizing: border-box; cursor: pointer; text-decoration: none; font-size: 14px; font-weight: bold; margin: 0; padding: 12px 24px; text-transform: capitalize; border-color: #3498db;">
+              {% trans "Manage watchlist" %}
+            </a>
+            </td>
+          </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+
+  {% include '_snippets/email/footer.html' %}
+
+{% endblock html_body %}

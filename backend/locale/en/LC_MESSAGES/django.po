@@ -1,0 +1,176 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-23 20:37+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: movie_tracker/templates/media/email/release.html:5
+msgid "New Releases"
+msgstr ""
+
+#: movie_tracker/templates/media/email/release.html:9
+#: movie_tracker/templates/media/email/release.html:23
+msgid ""
+"Good news! The following items on your list have recently been released:"
+msgstr ""
+
+#: movie_tracker/templates/media/email/release.html:14
+msgid "Manage Watchlist:"
+msgstr ""
+
+#: movie_tracker/templates/media/email/release.html:57
+msgid "Manage watchlist"
+msgstr ""
+
+#: movie_tracker/templates/users/email/account_deleted_confirmation.html:4
+#, python-format
+msgid "%(app_name)s - Your account has been successfully deleted!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/account_deleted_confirmation.html:8
+msgid "Your account has been successfully deleted."
+msgstr ""
+
+#: movie_tracker/templates/users/email/account_deleted_confirmation.html:16
+msgid "Your account has been deleted."
+msgstr ""
+
+#: movie_tracker/templates/users/email/activation.html:4
+#, python-format
+msgid "%(app_name)s - Account activation"
+msgstr ""
+
+#: movie_tracker/templates/users/email/activation.html:8
+#, python-format
+msgid ""
+"\n"
+"      You're receiving this email because you've signed up for a "
+"%(app_name)s account.\n"
+msgstr ""
+
+#: movie_tracker/templates/users/email/activation.html:12
+msgid "Please go to the following page to activate account:"
+msgstr ""
+
+#: movie_tracker/templates/users/email/activation.html:21
+#, python-format
+msgid ""
+"\n"
+"      You're receiving this email because you've signed up for a "
+"%(app_name)s account.\n"
+"    "
+msgstr ""
+
+#: movie_tracker/templates/users/email/activation.html:39
+msgid "Activate account"
+msgstr ""
+
+#: movie_tracker/templates/users/email/confirmation.html:4
+#, python-format
+msgid ""
+"\n"
+"%(app_name)s - Your account has been successfully created and activated!\n"
+msgstr ""
+
+#: movie_tracker/templates/users/email/confirmation.html:10
+#: movie_tracker/templates/users/email/confirmation.html:19
+msgid "Your account has been created and is ready to use!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/confirmation.html:11
+msgid "Login here:"
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_changed_confirmation.html:4
+#, python-format
+msgid "%(app_name)s - Your email has been successfully changed!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_changed_confirmation.html:8
+#: movie_tracker/templates/users/email/email_changed_confirmation.html:15
+msgid "Your email has been changed!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_update.html:4
+#, python-format
+msgid "%(app_name)s - Email changed "
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_update.html:8
+#, python-format
+msgid ""
+"\n"
+"You're receiving this email because you requested to change the email for "
+"your user account at %(app_name)s.\n"
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_update.html:12
+msgid "Please go to the following page to validate the new email address:"
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_update.html:21
+#, python-format
+msgid ""
+"\n"
+"      You're receiving this email because you requested to change the email "
+"for your user account at %(app_name)s.\n"
+"    "
+msgstr ""
+
+#: movie_tracker/templates/users/email/email_update.html:36
+msgid "Confirm new email address"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_changed_confirmation.html:4
+#, python-format
+msgid "%(app_name)s - Your password has been successfully changed!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_changed_confirmation.html:8
+#: movie_tracker/templates/users/email/password_changed_confirmation.html:15
+msgid "Your password has been changed!"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_reset.html:4
+#, python-format
+msgid "%(app_name)s - Password reset"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_reset.html:8
+#, python-format
+msgid ""
+"\n"
+"You're receiving this email because you requested a password reset for your "
+"user account at %(app_name)s.\n"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_reset.html:12
+msgid "Please go to the following page and choose a new password:"
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_reset.html:21
+#, python-format
+msgid ""
+"\n"
+"      You're receiving this email because you requested a password reset for "
+"your user account at %(app_name)s.\n"
+"    "
+msgstr ""
+
+#: movie_tracker/templates/users/email/password_reset.html:36
+msgid "Reset password"
+msgstr ""

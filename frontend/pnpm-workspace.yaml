@@ -1,0 +1,14 @@
+onlyBuiltDependencies:
+  - cypress
+sideEffectsCache: false
+overrides:
+  "@types/react": "19.3.3"
+  "@types/react-dom": "19.3.0"
+minimumReleaseAgeExclude:
+  - react-hook-form@7.85.0
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  cypress: true
+  sharp: true
+  unrs-resolver: true

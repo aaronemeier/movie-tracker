@@ -1,0 +1,13 @@
+{
+    "Search": [
+        {
+            "Title": "The Departed",
+            "Year": "2006",
+            "imdbID": "tt0407887",
+            "Type": "movie",
+            "Poster": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_SX300.jpg"
+        }
+    ],
+    "totalResults": "1",
+    "Response": "True"
+}

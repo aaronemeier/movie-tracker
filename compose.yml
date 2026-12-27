@@ -1,0 +1,99 @@
+name: "movie-tracker"
+
+x-backend: &backend
+  build:
+    context: ./backend
+  image: movie-tracker-backend
+  restart: unless-stopped
+  environment: &backend-env
+    DJANGO_SETTINGS_MODULE: movie_tracker_config.settings.production
+    DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:-change-me}
+    JWT_KEY: ${JWT_KEY:-change-me-too}
+    DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
+    DJANGO_CSRF_TRUSTED_ORIGINS: ${APP_BACKEND_URL:-http://localhost:8000}
+    DJANGO_CORS_ALLOWED_ORIGINS: http://${APP_FRONTEND_DOMAIN:-localhost:3000}
+    APP_FRONTEND_DOMAIN: ${APP_FRONTEND_DOMAIN:-localhost:3000}
+    APP_BACKEND_DOMAIN: ${APP_BACKEND_DOMAIN:-localhost:8000}
+    APP_FRONTEND_URL: ${APP_FRONTEND_URL:-http://localhost:3000/}
+    APP_BACKEND_URL: ${APP_BACKEND_URL:-http://localhost:8000/}
+    APP_SUPPORT_EMAIL: ${APP_SUPPORT_EMAIL:-support@example.com}
+    DJANGO_ADMIN_NAME: ${DJANGO_ADMIN_NAME:-Administrator}
+    DJANGO_ADMIN_EMAIL: ${DJANGO_ADMIN_EMAIL:-support@example.com}
+    DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD:-postgres}@postgres:5432/movie_tracker
+    CELERY_BROKER_URL: redis://valkey:6379/0
+    DJANGO_EMAIL_URL: ${DJANGO_EMAIL_URL:-smtp://mailhog:1025}
+    DJANGO_DEFAULT_FROM_EMAIL: ${DJANGO_DEFAULT_FROM_EMAIL:-Movie Tracker <noreply@example.com>}
+    OMDB_API_KEY: ${OMDB_API_KEY:-}
+    TMDB_API_KEY: ${TMDB_API_KEY:-}
+  depends_on: &backend-depends
+    postgres:
+      condition: service_healthy
+    valkey:
+      condition: service_started
+    migrate:
+      condition: service_completed_successfully
+
+services:
+  postgres:
+    image: "postgres:18-bookworm"
+    restart: unless-stopped
+    ports: [ "5432:5432" ]
+    volumes: [ "postgres:/var/lib/postgresql" ]
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: movie_tracker
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres -d movie_tracker" ]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  valkey:
+    image: "valkey/valkey"
+    restart: unless-stopped
+    ports: [ "6379:6379" ]
+    volumes: [ "valkey:/data" ]
+
+  mailhog:
+    image: "mailhog/mailhog"
+    platform: linux/amd64
+    restart: unless-stopped
+    ports: [ "1025:1025", "8025:8025" ]
+
+  migrate:
+    <<: *backend
+    restart: "no"
+    command: [ "python", "manage.py", "migrate", "--noinput" ]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  backend:
+    <<: *backend
+    ports: [ "8000:8000" ]
+
+  worker:
+    <<: *backend
+    command: [ "celery", "-A", "movie_tracker_config.celery_app", "worker", "--loglevel=info", "-Q", "celery,high_priority,low_priority,mailing" ]
+
+  beat:
+    <<: *backend
+    command: [ "celery", "-A", "movie_tracker_config.celery_app", "beat", "--loglevel=info" ]
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_BACKEND_URL: ${APP_BACKEND_URL:-http://localhost:8000}
+        NEXT_PUBLIC_DEBUG_MODE_ENABLED: ${NEXT_PUBLIC_DEBUG_MODE_ENABLED:-false}
+        NEXT_PUBLIC_DEMO_USER_EMAIL: ${NEXT_PUBLIC_DEMO_USER_EMAIL:-}
+        NEXT_PUBLIC_DEMO_USER_PASSWORD: ${NEXT_PUBLIC_DEMO_USER_PASSWORD:-}
+    image: movie-tracker-frontend
+    restart: unless-stopped
+    ports: [ "3000:3000" ]
+    depends_on: [ backend ]
+
+volumes:
+  postgres:
+  valkey:

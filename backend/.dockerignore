@@ -1,0 +1,18 @@
+# Use whitelisting for dotfiles
+.*
+
+# Cache
+__pycache__
+**/*/.DS_Store
+
+# Other none-production files
+docs/
+tests/
+Dockerfile
+README.md
+
+# Local artifacts
+mediafiles/
+celerybeat-schedule
+coverage.xml
+report.xml

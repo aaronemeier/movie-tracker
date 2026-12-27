@@ -1,0 +1,22 @@
+{% load i18n %}
+
+{% block subject %}
+{% blocktrans %}
+{{ app_name }} - Your account has been successfully created and activated!
+{% endblocktrans %}
+{% endblock %}
+
+{% block text_body %}
+{% trans "Your account has been created and is ready to use!" %}
+{% trans "Login here:" %}
+{{ url }}
+{% include '_snippets/email/footer.txt' %}
+{% endblock text_body %}
+
+{% block html_body %}
+  {% include '_snippets/email/header.html' %}
+
+  <p>{% trans "Your account has been created and is ready to use!" %}</p>
+
+  {% include '_snippets/email/footer.html' %}
+{% endblock html_body %}

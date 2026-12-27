@@ -1,0 +1,29 @@
+// Bootstrap functions to manipulate colors, SVGs, calc, etc.
+@import 'bootstrap/scss/functions';
+
+// Customization
+@import '../variables.module';
+
+// Required
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap/scss/mixins';
+
+// Icons
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+html,
+body {
+  height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+main {
+  height: 100% !important;
+}
+
+// Google Consent Banner
+.ipr-container {
+  background-color: #272b30 !important;
+  border-color: #272b30 !important;
+}

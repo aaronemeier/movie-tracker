@@ -1,0 +1,53 @@
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+# Install the frontend dependencies
+install:
+    pnpm install --frozen-lockfile
+
+# Lint, format check and translation check the frontend
+lint:
+    pnpm lint:check
+    pnpm format:check
+    pnpm i18n:check
+
+# Fix lint findings and format the frontend
+fix:
+    pnpm format_lint:fix
+
+# Build the frontend
+build:
+    pnpm build
+
+# Start the development server
+dev:
+    pnpm dev
+
+# List outdated dependencies
+outdated:
+    pnpm outdated
+
+# Update the dependencies
+update:
+    pnpm update
+
+# Run the Cypress E2E tests against the backend (this needs an OMDB_API_KEY set)
+e2e:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    docker compose -f ../compose.yml up -d --build backend worker
+    echo "Waiting for the backend..."
+    for _ in $(seq 1 60); do
+        if curl -fsS -o /dev/null http://localhost:8000/admin/login/; then break; fi
+        sleep 2
+    done
+    curl -fsS -o /dev/null http://localhost:8000/admin/login/
+    # Fails when the account already exists from an earlier run, which is fine
+    docker compose -f ../compose.yml exec -T \
+        -e DJANGO_SUPERUSER_USERNAME=admin \
+        -e DJANGO_SUPERUSER_EMAIL=admin@example.com \
+        -e DJANGO_SUPERUSER_PASSWORD=password \
+        -e DJANGO_SUPERUSER_FIRST_NAME=System \
+        -e DJANGO_SUPERUSER_LAST_NAME=Administrator \
+        backend python manage.py createsuperuser --noinput || true
+    pnpm exec cypress install
+    NEXT_PUBLIC_DEBUG_MODE_ENABLED=false pnpm e2e:ci

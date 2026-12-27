@@ -1,0 +1,50 @@
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+# Install the backend dependencies
+install:
+    uv sync --frozen
+
+# Lint, format check and type check the backend
+lint:
+    uv run --frozen ruff check .
+    uv run --frozen ruff format --check .
+    uv run --frozen mypy
+
+# Fix lint findings and format the backend
+fix:
+    uv run --frozen ruff check --fix .
+    uv run --frozen ruff format .
+
+# Run the backend tests
+test *args:
+    DJANGO_SETTINGS_MODULE=movie_tracker_config.settings.test uv run --frozen python manage.py compilemessages --ignore .venv
+    uv run --frozen pytest --cov --cov-report=term --cov-report=xml --junitxml=report.xml {{ args }}
+
+# Start the development server
+run:
+    uv run --frozen python manage.py runserver
+
+# Apply the database migrations
+migrate:
+    uv run --frozen python manage.py migrate
+
+# Show the state of the database migrations
+showmigrations:
+    uv run --frozen python manage.py showmigrations
+
+# Update the translation files
+makemessages:
+    uv run --frozen python manage.py makemessages -l de --ignore .venv
+
+# Compile the translation files
+compilemessages:
+    uv run --frozen python manage.py compilemessages --ignore .venv
+
+# Create the admin account (admin@example.com / password)
+createsuperuser:
+    DJANGO_SUPERUSER_USERNAME=admin \
+    DJANGO_SUPERUSER_EMAIL=admin@example.com \
+    DJANGO_SUPERUSER_PASSWORD=password \
+    DJANGO_SUPERUSER_FIRST_NAME=System \
+    DJANGO_SUPERUSER_LAST_NAME=Administrator \
+    uv run --frozen python manage.py createsuperuser --noinput
